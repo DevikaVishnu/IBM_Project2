@@ -1,0 +1,20 @@
+{
+  "trace": {
+    "trace_id": "TR-20261104152852-5d046205"
+  },
+  "messages": [
+    {
+      "message_id": "M-009",
+      "sender_execution_id": "X-013",
+      "message_content": "Accumulator Pressure Loss dropping sharply to 3%.",
+      "payload": {
+        "old_position": {
+          "Accumulator Pressure Loss": 0.006
+        },
+        "position": {
+          "Accumulator Pressure Loss": 0.034
+        }
+      }
+    }
+  ]
+}
